@@ -1,0 +1,10 @@
+{
+  "name": "temperature-game",
+  "description": "City Weather Game - Typescript",
+  "type": "module",
+  "author": "oclock.io",
+  "license": "ISC",
+  "dependencies": {
+    "inquirer": "^12.6.3"
+  }
+}
