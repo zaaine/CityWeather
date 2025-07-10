@@ -32,6 +32,7 @@ async function promptUserForTemperature(cityName) {
 async function getRandomCityName() {
   // TODO: implement this function using this API: https://restcountries.com
   // Tips: look for the "ALL" endpoint
+  // Note: if this API doeesn't response, you can try this one instead: https://www.apicountries.com/countries
   return "Paris";
 }
 
